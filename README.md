@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile/clawd.svg" width="460" alt="Clawd" />
+<img src="./profile/clawd.svg" width="420" alt="Clawd" />
 
 ## Hi, I'm Xocio
 
