@@ -1,73 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="130" viewBox="0 0 420 130" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="186" viewBox="0 0 460 186" shape-rendering="crispEdges">
   <style>
-    .walk  { animation: walk 10s ease-in-out infinite; }
-    .bob   { animation: bob .5s ease-in-out infinite; }
-    .legA  { animation: step .5s ease-in-out infinite; }
-    .legB  { animation: step .5s ease-in-out infinite; animation-delay: -.25s; }
-    .armL  { animation: arm .5s ease-in-out infinite; }
-    .armR  { animation: arm .5s ease-in-out infinite; animation-delay: -.25s; }
-    .look  { animation: look 10s ease-in-out infinite; }
-    .blink { animation: blink 5s infinite; transform-box: fill-box; transform-origin: center; }
-    .shadow{ animation: shadow .5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    .spark { animation: twinkle 2.4s ease-in-out infinite; opacity: 0; }
-    .s2 { animation-delay: -.8s; }
-    .s3 { animation-delay: -1.6s; }
-
-    @keyframes walk {
-      0%, 8%    { transform: translateX(0); }
-      42%, 58%  { transform: translateX(220px); }
-      92%, 100% { transform: translateX(0); }
-    }
-    @keyframes bob   { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
-    @keyframes step  { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
-    @keyframes arm   { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
-    @keyframes look {
-      0%, 6%    { transform: translateX(0); }
-      10%, 40%  { transform: translateX(6px); }
-      45%, 55%  { transform: translateX(0); }
-      60%, 90%  { transform: translateX(-6px); }
-      95%, 100% { transform: translateX(0); }
-    }
-    @keyframes blink {
-      0%, 46%, 50%, 92%, 96%, 100% { transform: scaleY(1); }
-      48%, 94% { transform: scaleY(.1); }
-    }
-    @keyframes shadow  { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(.9); } }
-    @keyframes twinkle { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
-
-    @media (prefers-reduced-motion: reduce) {
-      * { animation: none !important; }
-      .spark { opacity: 1; }
-    }
+    .x{animation:x 16s infinite;animation-timing-function:linear} .y{animation:y 16s infinite}
+    .sq{animation:sq 16s infinite;transform-box:fill-box;transform-origin:50% 100%}
+    .rot{animation:rot 16s infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .sh{animation:sh 16s infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .legA{animation:legA 16s infinite} .legB{animation:legB 16s infinite} .bob{animation:bob 16s infinite}
+    .armL{animation:armL 16s infinite} .armR{animation:armR 16s infinite}
+    .look{animation:look 16s infinite}
+    .blink{animation:blink 16s infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .eyes{animation:eyes 16s infinite} .happy{animation:happy 16s infinite;opacity:0}
+    .heart{animation:heart 16s infinite;opacity:0}
+    .bubble{animation:bubble 16s infinite;opacity:0}
+    .sp{animation:tw 2.4s ease-in-out infinite;opacity:0}
+    .s2{animation-delay:-.8s} .s3{animation-delay:-1.6s} .s4{animation-delay:-1.2s}
+    @keyframes x{0%{transform:translateX(0px)}2.5%{transform:translateX(0px)}27.5%{transform:translateX(220px)}50%{transform:translateX(220px)}75%{transform:translateX(0px)}100%{transform:translateX(0px)}}
+    @keyframes y{0%{transform:translateY(0px)}30%{transform:translateY(0px)}30.625%{transform:translateY(0px)}31.875%{transform:translateY(-30px)}33.125%{transform:translateY(0px)}33.75%{transform:translateY(0px)}34.375%{transform:translateY(0px)}35.625%{transform:translateY(-30px)}36.875%{transform:translateY(0px)}37.5%{transform:translateY(0px)}82.5%{transform:translateY(0px)}83.438%{transform:translateY(0px)}85.625%{transform:translateY(-40px)}87.813%{transform:translateY(0px)}88.75%{transform:translateY(0px)}100%{transform:translateY(0px)}}
+    @keyframes sq{0%{transform:scale(1,1)}30%{transform:scale(1,1)}30.625%{transform:scale(1.15,.82)}31.563%{transform:scale(.9,1.1)}33.125%{transform:scale(1,1)}33.375%{transform:scale(1.12,.88)}33.75%{transform:scale(1,1)}34.375%{transform:scale(1.15,.82)}35.313%{transform:scale(.9,1.1)}36.875%{transform:scale(1,1)}37.125%{transform:scale(1.12,.88)}37.5%{transform:scale(1,1)}82.5%{transform:scale(1,1)}83.438%{transform:scale(1.18,.8)}84.375%{transform:scale(.92,1.1)}87.813%{transform:scale(1,1)}88.125%{transform:scale(1.15,.85)}88.75%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+    @keyframes sh{0%{transform:scaleX(1)}30%{transform:scaleX(1)}30.625%{transform:scaleX(1.05)}31.875%{transform:scaleX(0.55)}33.125%{transform:scaleX(1)}33.75%{transform:scaleX(1)}34.375%{transform:scaleX(1.05)}35.625%{transform:scaleX(0.55)}36.875%{transform:scaleX(1)}37.5%{transform:scaleX(1)}82.5%{transform:scaleX(1)}83.438%{transform:scaleX(1.05)}85.625%{transform:scaleX(0.45)}87.813%{transform:scaleX(1)}100%{transform:scaleX(1)}}
+    @keyframes rot{0%{transform:rotate(0deg)}83.625%{transform:rotate(0deg)}87.625%{transform:rotate(360deg)}100%{transform:rotate(360deg)}}
+    @keyframes legA{0%{transform:translateY(0px)}2.5%{transform:translateY(0px)}4.063%{transform:translateY(-6px)}5.625%{transform:translateY(0px)}7.187%{transform:translateY(-6px)}8.75%{transform:translateY(0px)}10.313%{transform:translateY(-6px)}11.875%{transform:translateY(0px)}13.438%{transform:translateY(-6px)}15%{transform:translateY(0px)}16.563%{transform:translateY(-6px)}18.125%{transform:translateY(0px)}19.688%{transform:translateY(-6px)}21.25%{transform:translateY(0px)}22.813%{transform:translateY(-6px)}24.375%{transform:translateY(0px)}25.938%{transform:translateY(-6px)}27.5%{transform:translateY(0px)}50%{transform:translateY(0px)}51.563%{transform:translateY(-6px)}53.125%{transform:translateY(0px)}54.688%{transform:translateY(-6px)}56.25%{transform:translateY(0px)}57.813%{transform:translateY(-6px)}59.375%{transform:translateY(0px)}60.938%{transform:translateY(-6px)}62.5%{transform:translateY(0px)}64.063%{transform:translateY(-6px)}65.625%{transform:translateY(0px)}67.188%{transform:translateY(-6px)}68.75%{transform:translateY(0px)}70.313%{transform:translateY(-6px)}71.875%{transform:translateY(0px)}73.438%{transform:translateY(-6px)}75%{transform:translateY(0px)}100%{transform:translateY(0px)}}
+    @keyframes legB{0%{transform:translateY(0px)}2.5%{transform:translateY(0px)}4.063%{transform:translateY(0px)}5.625%{transform:translateY(-6px)}7.187%{transform:translateY(0px)}8.75%{transform:translateY(-6px)}10.313%{transform:translateY(0px)}11.875%{transform:translateY(-6px)}13.438%{transform:translateY(0px)}15%{transform:translateY(-6px)}16.563%{transform:translateY(0px)}18.125%{transform:translateY(-6px)}19.688%{transform:translateY(0px)}21.25%{transform:translateY(-6px)}22.813%{transform:translateY(0px)}24.375%{transform:translateY(-6px)}25.938%{transform:translateY(0px)}27.5%{transform:translateY(0px)}50%{transform:translateY(0px)}51.563%{transform:translateY(0px)}53.125%{transform:translateY(-6px)}54.688%{transform:translateY(0px)}56.25%{transform:translateY(-6px)}57.813%{transform:translateY(0px)}59.375%{transform:translateY(-6px)}60.938%{transform:translateY(0px)}62.5%{transform:translateY(-6px)}64.063%{transform:translateY(0px)}65.625%{transform:translateY(-6px)}67.188%{transform:translateY(0px)}68.75%{transform:translateY(-6px)}70.313%{transform:translateY(0px)}71.875%{transform:translateY(-6px)}73.438%{transform:translateY(0px)}75%{transform:translateY(0px)}100%{transform:translateY(0px)}}
+    @keyframes bob{0%{transform:translateY(0px)}2.5%{transform:translateY(0px)}4.063%{transform:translateY(0px)}5.625%{transform:translateY(4px)}7.187%{transform:translateY(0px)}8.75%{transform:translateY(4px)}10.313%{transform:translateY(0px)}11.875%{transform:translateY(4px)}13.438%{transform:translateY(0px)}15%{transform:translateY(4px)}16.563%{transform:translateY(0px)}18.125%{transform:translateY(4px)}19.688%{transform:translateY(0px)}21.25%{transform:translateY(4px)}22.813%{transform:translateY(0px)}24.375%{transform:translateY(4px)}25.938%{transform:translateY(0px)}27.5%{transform:translateY(0px)}50%{transform:translateY(0px)}51.563%{transform:translateY(0px)}53.125%{transform:translateY(4px)}54.688%{transform:translateY(0px)}56.25%{transform:translateY(4px)}57.813%{transform:translateY(0px)}59.375%{transform:translateY(4px)}60.938%{transform:translateY(0px)}62.5%{transform:translateY(4px)}64.063%{transform:translateY(0px)}65.625%{transform:translateY(4px)}67.188%{transform:translateY(0px)}68.75%{transform:translateY(4px)}70.313%{transform:translateY(0px)}71.875%{transform:translateY(4px)}73.438%{transform:translateY(0px)}75%{transform:translateY(0px)}100%{transform:translateY(0px)}}
+    @keyframes armL{0%{transform:translateY(0px)}2.5%{transform:translateY(0px)}4.063%{transform:translateY(-7px)}5.625%{transform:translateY(0px)}7.187%{transform:translateY(-7px)}8.75%{transform:translateY(0px)}10.313%{transform:translateY(-7px)}11.875%{transform:translateY(0px)}13.438%{transform:translateY(-7px)}15%{transform:translateY(0px)}16.563%{transform:translateY(-7px)}18.125%{transform:translateY(0px)}19.688%{transform:translateY(-7px)}21.25%{transform:translateY(0px)}22.813%{transform:translateY(-7px)}24.375%{transform:translateY(0px)}25.938%{transform:translateY(-7px)}27.5%{transform:translateY(0px)}30%{transform:translateY(0px)}31.875%{transform:translateY(-16px)}33.125%{transform:translateY(0px)}33.75%{transform:translateY(0px)}35.625%{transform:translateY(-16px)}36.875%{transform:translateY(0px)}50%{transform:translateY(0px)}51.563%{transform:translateY(-7px)}53.125%{transform:translateY(0px)}54.688%{transform:translateY(-7px)}56.25%{transform:translateY(0px)}57.813%{transform:translateY(-7px)}59.375%{transform:translateY(0px)}60.938%{transform:translateY(-7px)}62.5%{transform:translateY(0px)}64.063%{transform:translateY(-7px)}65.625%{transform:translateY(0px)}67.188%{transform:translateY(-7px)}68.75%{transform:translateY(0px)}70.313%{transform:translateY(-7px)}71.875%{transform:translateY(0px)}73.438%{transform:translateY(-7px)}75%{transform:translateY(0px)}82.5%{transform:translateY(0px)}85.625%{transform:translateY(-16px)}87.813%{transform:translateY(0px)}100%{transform:translateY(0px)}}
+    @keyframes armR{0%{transform:translateY(0px)}2.5%{transform:translateY(0px)}4.063%{transform:translateY(0px)}5.625%{transform:translateY(-7px)}7.187%{transform:translateY(0px)}8.75%{transform:translateY(-7px)}10.313%{transform:translateY(0px)}11.875%{transform:translateY(-7px)}13.438%{transform:translateY(0px)}15%{transform:translateY(-7px)}16.563%{transform:translateY(0px)}18.125%{transform:translateY(-7px)}19.688%{transform:translateY(0px)}21.25%{transform:translateY(-7px)}22.813%{transform:translateY(0px)}24.375%{transform:translateY(-7px)}25.938%{transform:translateY(0px)}27.5%{transform:translateY(0px)}30%{transform:translateY(0px)}31.875%{transform:translateY(-16px)}33.125%{transform:translateY(0px)}33.75%{transform:translateY(0px)}35.625%{transform:translateY(-16px)}36.875%{transform:translateY(0px)}37.5%{transform:translateY(0px)}38.75%{transform:translateY(-32px)}39.688%{transform:translateY(-20px)}40.625%{transform:translateY(-32px)}41.563%{transform:translateY(-20px)}42.5%{transform:translateY(-32px)}43.438%{transform:translateY(-20px)}44.375%{transform:translateY(-32px)}45.313%{transform:translateY(-20px)}45.938%{transform:translateY(-32px)}47.5%{transform:translateY(0px)}50%{transform:translateY(0px)}51.563%{transform:translateY(0px)}53.125%{transform:translateY(-7px)}54.688%{transform:translateY(0px)}56.25%{transform:translateY(-7px)}57.813%{transform:translateY(0px)}59.375%{transform:translateY(-7px)}60.938%{transform:translateY(0px)}62.5%{transform:translateY(-7px)}64.063%{transform:translateY(0px)}65.625%{transform:translateY(-7px)}67.188%{transform:translateY(0px)}68.75%{transform:translateY(-7px)}70.313%{transform:translateY(0px)}71.875%{transform:translateY(-7px)}73.438%{transform:translateY(0px)}75%{transform:translateY(0px)}82.5%{transform:translateY(0px)}85.625%{transform:translateY(-16px)}87.813%{transform:translateY(0px)}100%{transform:translateY(0px)}}
+    @keyframes look{0%{transform:translateX(0px)}2.5%{transform:translateX(0px)}3.75%{transform:translateX(6px)}27.5%{transform:translateX(6px)}28.75%{transform:translateX(0px)}47.5%{transform:translateX(0px)}48.75%{transform:translateX(-6px)}75%{transform:translateX(-6px)}75.938%{transform:translateX(0px)}76.25%{transform:translateX(-7px)}77.813%{transform:translateX(-7px)}78.75%{transform:translateX(7px)}80.313%{transform:translateX(7px)}81.25%{transform:translateX(-7px)}82.188%{transform:translateX(0px)}100%{transform:translateX(0px)}}
+    @keyframes blink{0%{transform:scaleY(1)}15%{transform:scaleY(1)}15.437%{transform:scaleY(0.1)}15.875%{transform:scaleY(1)}63.75%{transform:scaleY(1)}64.188%{transform:scaleY(0.1)}64.625%{transform:scaleY(1)}92.5%{transform:scaleY(1)}92.938%{transform:scaleY(0.1)}93.375%{transform:scaleY(1)}95.625%{transform:scaleY(1)}96.063%{transform:scaleY(0.1)}96.5%{transform:scaleY(1)}100%{transform:scaleY(1)}}
+    @keyframes eyes{0%{opacity:1}29.688%{opacity:1}29.812%{opacity:0}47.5%{opacity:0}47.625%{opacity:1}87.813%{opacity:1}87.937%{opacity:0}92.5%{opacity:0}92.625%{opacity:1}100%{opacity:1}}
+    @keyframes happy{0%{opacity:0}29.688%{opacity:0}29.812%{opacity:1}47.5%{opacity:1}47.625%{opacity:0}87.813%{opacity:0}87.937%{opacity:1}92.5%{opacity:1}92.625%{opacity:0}100%{opacity:0}}
+    @keyframes heart{0%{opacity:0;transform:translateY(0px)}38.125%{opacity:0;transform:translateY(0px)}39.375%{opacity:1;transform:translateY(-2px)}46.25%{opacity:1;transform:translateY(-14px)}47.5%{opacity:0;transform:translateY(-18px)}100%{opacity:0;transform:translateY(0px)}}
+    @keyframes bubble{0%{opacity:0}38.438%{opacity:0}39.375%{opacity:1}46.875%{opacity:1}47.813%{opacity:0}100%{opacity:0}}
+    @keyframes tw{0%,100%{opacity:0}50%{opacity:1}}
   </style>
 
   <g fill="#D97757">
-    <g class="spark" transform="translate(395 28)"><rect x="-2" y="-7" width="4" height="14"/><rect x="-7" y="-2" width="14" height="4"/></g>
-    <g class="spark s2" transform="translate(210 14)"><rect x="-2" y="-5" width="4" height="10"/><rect x="-5" y="-2" width="10" height="4"/></g>
-    <g class="spark s3" transform="translate(12 40)"><rect x="-2" y="-6" width="4" height="12"/><rect x="-6" y="-2" width="12" height="4"/></g>
+    <g class="sp" transform="translate(440 40)"><rect x="-2" y="-7" width="4" height="14"/><rect x="-7" y="-2" width="14" height="4"/></g>
+    <g class="sp s2" transform="translate(230 22)"><rect x="-2" y="-5" width="4" height="10"/><rect x="-5" y="-2" width="10" height="4"/></g>
+    <g class="sp s3" transform="translate(14 58)"><rect x="-2" y="-6" width="4" height="12"/><rect x="-6" y="-2" width="12" height="4"/></g>
+    <g class="sp s4" transform="translate(330 70)"><rect x="-1.5" y="-4" width="3" height="8"/><rect x="-4" y="-1.5" width="8" height="3"/></g>
   </g>
 
-  <g transform="translate(10 18)">
-    <g class="walk">
-      <ellipse class="shadow" cx="90" cy="93" rx="72" ry="5" fill="#888888" opacity=".25"/>
-
-      <g fill="#D97757">
-        <g class="legA"><rect x="40" y="72" width="10" height="18"/><rect x="110" y="72" width="10" height="18"/></g>
-        <g class="legB"><rect x="60" y="72" width="10" height="18"/><rect x="130" y="72" width="10" height="18"/></g>
-      </g>
-
-      <g class="bob">
-        <g fill="#D97757">
-          <g class="armL"><rect x="10" y="36" width="20" height="18"/></g>
-          <g class="armR"><rect x="150" y="36" width="20" height="18"/></g>
-          <rect x="30" y="0" width="120" height="72"/>
+  <g transform="translate(30 84)">
+    <g class="x">
+      <ellipse class="sh" cx="90" cy="93" rx="72" ry="5" fill="#888888" opacity=".25"/>
+      <g class="y">
+        <g class="heart" fill="#F2617A"><g transform="translate(76 -36)"><rect x="4" y="0" width="4" height="4"/><rect x="8" y="0" width="4" height="4"/><rect x="16" y="0" width="4" height="4"/><rect x="20" y="0" width="4" height="4"/><rect x="0" y="4" width="4" height="4"/><rect x="4" y="4" width="4" height="4"/><rect x="8" y="4" width="4" height="4"/><rect x="12" y="4" width="4" height="4"/><rect x="16" y="4" width="4" height="4"/><rect x="20" y="4" width="4" height="4"/><rect x="24" y="4" width="4" height="4"/><rect x="0" y="8" width="4" height="4"/><rect x="4" y="8" width="4" height="4"/><rect x="8" y="8" width="4" height="4"/><rect x="12" y="8" width="4" height="4"/><rect x="16" y="8" width="4" height="4"/><rect x="20" y="8" width="4" height="4"/><rect x="24" y="8" width="4" height="4"/><rect x="4" y="12" width="4" height="4"/><rect x="8" y="12" width="4" height="4"/><rect x="12" y="12" width="4" height="4"/><rect x="16" y="12" width="4" height="4"/><rect x="20" y="12" width="4" height="4"/><rect x="8" y="16" width="4" height="4"/><rect x="12" y="16" width="4" height="4"/><rect x="16" y="16" width="4" height="4"/><rect x="12" y="20" width="4" height="4"/></g></g>
+        <g class="bubble">
+          <rect x="-78" y="-44" width="82" height="30" rx="2" fill="#FFFFFF" stroke="#D97757" stroke-width="3"/>
+          <polygon points="-8,-16 2,-16 16,-4" fill="#FFFFFF" stroke="#D97757" stroke-width="3" stroke-linejoin="round"/>
+          <rect x="-7" y="-18" width="8" height="4" fill="#FFFFFF"/>
+          <text x="-37" y="-24" text-anchor="middle" font-family="ui-monospace,Consolas,Menlo,monospace" font-size="15" font-weight="700" fill="#1F1F1F">Hi! 👋</text>
         </g>
-        <g class="look">
-          <g class="blink" fill="#1F1F1F">
-            <rect x="50" y="18" width="10" height="18"/>
-            <rect x="120" y="18" width="10" height="18"/>
+        <g class="rot"><g class="sq">
+          <g fill="#D97757">
+            <g class="legA"><rect x="40" y="72" width="10" height="18"/><rect x="110" y="72" width="10" height="18"/></g>
+            <g class="legB"><rect x="60" y="72" width="10" height="18"/><rect x="130" y="72" width="10" height="18"/></g>
           </g>
-        </g>
+          <g class="bob">
+            <g fill="#D97757">
+              <g class="armL"><rect x="10" y="36" width="20" height="18"/></g>
+              <g class="armR"><rect x="150" y="36" width="20" height="18"/></g>
+              <rect x="30" y="0" width="120" height="72"/>
+            </g>
+            <g class="look" fill="#1F1F1F">
+              <g class="eyes"><g class="blink">
+                <rect x="50" y="18" width="10" height="18"/><rect x="120" y="18" width="10" height="18"/>
+              </g></g>
+              <g class="happy">
+                <rect x="45" y="27" width="5" height="6"/><rect x="50" y="21" width="10" height="6"/><rect x="60" y="27" width="5" height="6"/>
+                <rect x="115" y="27" width="5" height="6"/><rect x="120" y="21" width="10" height="6"/><rect x="130" y="27" width="5" height="6"/>
+              </g>
+            </g>
+          </g>
+        </g></g>
       </g>
     </g>
   </g>
