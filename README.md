@@ -22,18 +22,17 @@
 ### 🔥 Projects
 
 <p align="center">
-  <a href="https://github.com/Xocio/Campfire"><img width="49%" src="./profile/pin-Campfire.svg" alt="Campfire" /></a>
-  <a href="https://github.com/Xocio/CZero"><img width="49%" src="./profile/pin-CZero.svg" alt="CZero" /></a>
-  <a href="https://github.com/Xocio/ZeroUI"><img width="49%" src="./profile/pin-ZeroUI.svg" alt="ZeroUI" /></a>
-  <a href="https://github.com/Xocio/JMComicCu"><img width="49%" src="./profile/pin-JMComicCu.svg" alt="JMComicCu" /></a>
-  <a href="https://github.com/Xocio/WeDeep"><img width="49%" src="./profile/pin-WeDeep.svg" alt="WeDeep" /></a>
+  <a href="https://github.com/Xocio/Campfire"><img width="400" src="./profile/pin-Campfire.svg" alt="Campfire" /></a>
+  <a href="https://github.com/Xocio/CZero"><img width="400" src="./profile/pin-CZero.svg" alt="CZero" /></a>
+  <a href="https://github.com/Xocio/ZeroUI"><img width="400" src="./profile/pin-ZeroUI.svg" alt="ZeroUI" /></a>
+  <a href="https://github.com/Xocio/JMComicCu"><img width="400" src="./profile/pin-JMComicCu.svg" alt="JMComicCu" /></a>
 </p>
 
 ### 📈 Stats
 
 <p align="center">
-  <img height="170" src="./profile/stats.svg" alt="GitHub Stats" />
-  <img height="170" src="./profile/top-langs.svg" alt="Top Languages" />
+  <img width="400" src="./profile/stats.svg" alt="GitHub Stats" />
+  <img width="320" src="./profile/top-langs.svg" alt="Top Languages" />
 </p>
 
 <picture>
